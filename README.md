@@ -13,6 +13,8 @@ content through the Django admin.
 
 | | |
 |---|---|
+| **[Handover guide](docs/handover-guide.md)** | **Start here if you are not a developer** — running the site with Claude Code |
+| [Technical reference](docs/technical-reference.md) | The full technical picture: architecture, request flow, CI/CD, constraints |
 | [Development](docs/development.md) | Local setup, running tests, demo data, conventions |
 | [Architecture](docs/architecture.md) | How the pieces fit, the access model, request flow |
 | [Configuration](docs/configuration.md) | Every environment variable and what breaks without it |
